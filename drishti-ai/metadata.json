@@ -1,0 +1,6 @@
+{
+  "name": "DRISHTI AI",
+  "description": "Your World, Understood Through Sound. An AI-powered accessibility assistant for blind and visually impaired users featuring vision description, OCR reading, conversational scene Q&A, smart navigation, and voice control.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
